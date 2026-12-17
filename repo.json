@@ -1,0 +1,8 @@
+{
+  "name": "crsRepo",
+  "description": "Built with CsRepoStudio (26 plugins)",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/modigem/crsrepotes/builds/plugins.json"
+  ]
+}
