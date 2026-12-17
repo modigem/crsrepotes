@@ -1,0 +1,567 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Yurinime.cs3",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "Yurinime",
+    "internalName": "Yurinime",
+    "authors": [
+      "CsRepoStudio"
+    ],
+    "description": "Universal CloudStream plugin (animestream) - https://yurinime.com",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "language": "id",
+    "iconUrl": null,
+    "fileSize": 35542,
+    "fileHash": "e6f7d7dbe0a76ad86c468c8fc5d77063db0ce4bb14badb1b7244f643752fba67"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Anichin.cs3",
+    "status": 1,
+    "version": 6,
+    "apiVersion": 1,
+    "name": "Anichin",
+    "internalName": "Anichin",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming anime terlengkap dan terupdate dari Anichin.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anichin.moe&sz=%size%",
+    "fileSize": 30181,
+    "fileHash": "491ef64ecb53af4371082cd6145d5face22279fc4d95d008a2a2b1138531091c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Animasu.cs3",
+    "status": 1,
+    "version": 18,
+    "apiVersion": 1,
+    "name": "Animasu",
+    "internalName": "Animasu",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming anime subtitle Indonesia terlengkap dan terupdate dari Animasu.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=animasu.me&sz=%size%",
+    "fileSize": 36768,
+    "fileHash": "be19c329668b91e08afe543298794f6e80e2f293092abf3bb219a644ce476d41"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/AnimeIndo.cs3",
+    "status": 1,
+    "version": 32,
+    "apiVersion": 1,
+    "name": "AnimeIndo",
+    "internalName": "AnimeIndo",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming anime subtitle Indonesia terlengkap dan terupdate dari AnimeIndo.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anime-indo.lol&sz=%size%",
+    "fileSize": 27644,
+    "fileHash": "c2f88928ca3c5a9a6acdb5cf1a46a89a38222665098a247eb4b59df682da9b77"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/AnimeSail.cs3",
+    "status": 1,
+    "version": 21,
+    "apiVersion": 1,
+    "name": "AnimeSail",
+    "internalName": "AnimeSail",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming anime subtitle Indonesia terlengkap dari AnimeSail.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anisail.com&sz=%size%",
+    "fileSize": 28861,
+    "fileHash": "69df3073a02c8a1119a50c5ae3b46b628f4af81109184fdca6daeee8f41ed7bc"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Anoboy.cs3",
+    "status": 1,
+    "version": 7,
+    "apiVersion": 1,
+    "name": "Anoboy",
+    "internalName": "Anoboy",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton anime subtitle Indonesia terlengkap dan terupdate dari Anoboy.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=anoboy.lat&sz=%size%",
+    "fileSize": 33402,
+    "fileHash": "a7f5ff6f23ab868ee68d634f74c31db591e5935aee929d698685cf1d62f60d36"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Budi.cs3",
+    "status": 1,
+    "version": 3,
+    "apiVersion": 1,
+    "name": "Budi",
+    "internalName": "Budi",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Koleksi buku video edukasi anak dan literasi digital dari BUDI Kemendikdasmen.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "Movie"
+    ],
+    "language": "id",
+    "iconUrl": "https://budi.kemendikdasmen.go.id/assets/images/logo/si-glen.png",
+    "fileSize": 16973,
+    "fileHash": "8a868e01f6fc89e97793be79cedff369850ec4f9efdc24366ba7901415419137"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/DramaQu.cs3",
+    "status": 1,
+    "version": 4,
+    "apiVersion": 1,
+    "name": "DramaQu",
+    "internalName": "DramaQu",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming drama Korea, drama Asia, dan film subtitle Indonesia terupdate dari DramaQu.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AsianDrama",
+      "Movie"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dramaqu.ad&sz=%size%",
+    "fileSize": 30979,
+    "fileHash": "ad41adafa66ef018bcf5c09c7e54f3823f30551e05eb780fc545cd739aa9ebf5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Dubbindo.cs3",
+    "status": 1,
+    "version": 5,
+    "apiVersion": 1,
+    "name": "Dubbindo",
+    "internalName": "Dubbindo",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton kartun, anime, dan serial dubbing Indonesia dari Dubbindo.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Cartoon",
+      "Anime"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dubbindo.site&sz=%size%",
+    "fileSize": 17270,
+    "fileHash": "92257686d21d180f6160562968da4a59a8ff025ce99c03f4c09f14603375d0f9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Dutamovie.cs3",
+    "status": 1,
+    "version": 10,
+    "apiVersion": 1,
+    "name": "Dutamovie",
+    "internalName": "Dutamovie",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming film bioskop sub Indo terlengkap dari DutaMovie.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dutamovie21.co.im&sz=256",
+    "fileSize": 37189,
+    "fileHash": "86785acfed6bb37ab537d9888eae5045368b7658b16983b6fd5a9639f6931742"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Gomunime.cs3",
+    "status": 1,
+    "version": 10,
+    "apiVersion": 1,
+    "name": "Gomunime",
+    "internalName": "Gomunime",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming anime subtitle Indonesia terlengkap dari Gomunime.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=gomunime.top&sz=%size%",
+    "fileSize": 25542,
+    "fileHash": "bbbd86dd8e85fe62902c773ad182695da9836b935f4ba850d15f93cbf9596da4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Idlix.cs3",
+    "status": 1,
+    "version": 35,
+    "apiVersion": 1,
+    "name": "Idlix",
+    "internalName": "Idlix",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming film dan serial TV subtitle Indonesia terlengkap dari Idlix.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime",
+      "AsianDrama"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=z3.idlixku.com&sz=%size%",
+    "fileSize": 79640,
+    "fileHash": "7d63ae7c606be1ad32427a42374ed5d0cb03d36c7233f29c4a4191d46aa592bc"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/IndoTV.cs3",
+    "status": 1,
+    "version": 10,
+    "apiVersion": 1,
+    "name": "IndoTV",
+    "internalName": "IndoTV",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Siaran langsung saluran televisi nasional dan internasional Indonesia dari IndoTV.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=%size%",
+    "fileSize": 21145,
+    "fileHash": "6b73fa46399deac0cb593ce6ee70b02a0884692cc057bb5a2c1a7b4415ab92a4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Kuramanime.cs3",
+    "status": 1,
+    "version": 44,
+    "apiVersion": 1,
+    "name": "Kuramanime",
+    "internalName": "Kuramanime",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming dan download anime subtitle Indonesia kualitas tinggi dari Kuramanime.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=kuramanime.ing&sz=%size%",
+    "fileSize": 44788,
+    "fileHash": "727b97268232e87605c77d4f463c54f911dcefc830cdba210bf7ea5808ab9060"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Kuronime.cs3",
+    "status": 1,
+    "version": 25,
+    "apiVersion": 1,
+    "name": "Kuronime",
+    "internalName": "Kuronime",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming anime subtitle Indonesia dan download batch dari Kuronime.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=kuronime.sbs&sz=%size%",
+    "fileSize": 31161,
+    "fileHash": "690296d64fbb517c555d2d8d113183287adaf82b7a1de0131fb9e3ac367e38aa"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Layaranime.cs3",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "Layaranime",
+    "internalName": "Layaranime",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming anime terlengkap dan terupdate dari Layaranime.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=layaranime.net&sz=%size%",
+    "fileSize": 19105,
+    "fileHash": "e6d3f952b3ff72cf6423883ea1f2e88f1abd3e9ee9edbbbc6f3bf73d90ee1228"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/LayarKaca.cs3",
+    "status": 1,
+    "version": 32,
+    "apiVersion": 1,
+    "name": "LayarKaca",
+    "internalName": "LayarKaca",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming film bioskop sub Indo terlengkap dan terupdate dari LayarKaca21 (LK21).",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "Movie"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=lk21official.cc&sz=%size%",
+    "fileSize": 37628,
+    "fileHash": "cf39a0ce0884111f9a29e84ab6bdbfbc478181bb9013c69e9f25556f3a56ae35"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Ngefilm.cs3",
+    "status": 1,
+    "version": 4,
+    "apiVersion": 1,
+    "name": "Ngefilm",
+    "internalName": "Ngefilm",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming film dan drama series subtitle Indonesia dari Ngefilm.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=new39.ngefilm.site&sz=%size%",
+    "fileSize": 31851,
+    "fileHash": "537679f1f45087dfdbf47aab21f46203125448406129872504b4e11ddb702223"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Nimegami.cs3",
+    "status": 1,
+    "version": 17,
+    "apiVersion": 1,
+    "name": "Nimegami",
+    "internalName": "Nimegami",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming anime subtitle Indonesia dan download batch dari Nimegami.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=nimegami.id&sz=%size%",
+    "fileSize": 35650,
+    "fileHash": "cfd59abea9a0fed58a3d05a872798d62a1fdaeac9b960292d9445cc381250ce8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/NontonAnimeID.cs3",
+    "status": 1,
+    "version": 30,
+    "apiVersion": 1,
+    "name": "NontonAnimeID",
+    "internalName": "NontonAnimeID",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton anime subtitle Indonesia terlengkap dan terupdate gratis dari NontonAnimeID.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=nontonanime.id&sz=%size%",
+    "fileSize": 39564,
+    "fileHash": "753776fde360120d832e77a100b3090a5fdb1df41ae04ac0af7facbde20e0e7c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/NontonDrama.cs3",
+    "status": 1,
+    "version": 5,
+    "apiVersion": 1,
+    "name": "NontonDrama",
+    "internalName": "NontonDrama",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming drama Asia, drama Korea, dan serial TV sub Indo dari NontonDrama (Dramamu).",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tv.nontondrama.vip&sz=%size%",
+    "fileSize": 29701,
+    "fileHash": "f9c3e7046b442ac7263a6ad90abff5e25208960087846fe9ca987151d7514b0b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Oploverz.cs3",
+    "status": 1,
+    "version": 59,
+    "apiVersion": 1,
+    "name": "Oploverz",
+    "internalName": "Oploverz",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton anime subtitle Indonesia dari Oploverz dengan pilihan kualitas video.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=oploverz.xin&sz=%size%",
+    "fileSize": 60448,
+    "fileHash": "dceb0a07330c39841112191cc6277bddee7ff495bcce61c2bca488e3c2eac675"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Oppadrama.cs3",
+    "status": 1,
+    "version": 3,
+    "apiVersion": 1,
+    "name": "Oppadrama",
+    "internalName": "Oppadrama",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming drama Korea, drama Asia, dan film subtitle Indonesia terlengkap dari Oppadrama.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AsianDrama",
+      "Movie"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=v2.oppadrama.cc&sz=%size%",
+    "fileSize": 25197,
+    "fileHash": "b4ba05a8b0f47cdd21d8c0a7bfe92cea02f53b3d4f7bf41d427fcfe96af03a75"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Otakudesu.cs3",
+    "status": 1,
+    "version": 21,
+    "apiVersion": 1,
+    "name": "Otakudesu",
+    "internalName": "Otakudesu",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming anime subtitle Indonesia terlengkap dan terupdate dari Otakudesu.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=otakudesu.blog&sz=%size%",
+    "fileSize": 32478,
+    "fileHash": "3b3bd6feb99500a3000937f526ea7bee108129213eb934a30e0266c7bdbb38b1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Pencurimovie.cs3",
+    "status": 1,
+    "version": 8,
+    "apiVersion": 1,
+    "name": "Pencurimovie",
+    "internalName": "Pencurimovie",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming film dan serial subtitle Indonesia & Melayu dari Pencurimovie.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Cartoon"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=ww44.pencurimovie.baby&sz=%size%",
+    "fileSize": 18067,
+    "fileHash": "87fb44546d3019667fc89e70307d4933885f71d66b10826cac32d3959137e05f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/modigem/crsrepotes/builds/Samehadaku.cs3",
+    "status": 1,
+    "version": 29,
+    "apiVersion": 1,
+    "name": "Samehadaku",
+    "internalName": "Samehadaku",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Nonton streaming dan download anime subtitle Indonesia terbaru dari Samehadaku.",
+    "repositoryUrl": "https://github.com/modigem/crsrepotes",
+    "tvTypes": [
+      "AnimeMovie",
+      "OVA",
+      "Anime"
+    ],
+    "language": "id",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=v2.samehadaku.how&sz=%size%",
+    "fileSize": 22248,
+    "fileHash": "33e86918786443f72923d122db601b47de87c5caa1f0634d736c672b8efe816e"
+  }
+]
