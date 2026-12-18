@@ -1,0 +1,8 @@
+{
+  "name": "All-In Repo",
+  "description": "Built with CsRepoStudio (298 plugins)",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/modigem/crsrepotes/builds/plugins.json"
+  ]
+}
